@@ -1,0 +1,17 @@
+# Laravel
+/backend/vendor
+/backend/node_modules
+/backend/.env
+/backend/storage/*.key
+
+# Flutter
+/mobile/.dart_tool
+/mobile/build
+/mobile/android/.gradle
+/mobile/ios/Pods
+/mobile/.idea
+/mobile/.vscode
+
+# OS
+.DS_Store
+Thumbs.db
